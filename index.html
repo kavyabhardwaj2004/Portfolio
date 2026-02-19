@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavya Bhardwaj | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Ionicons for icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <!-- Fluid Splash Background -->
+    <canvas id="fluid-canvas"></canvas>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">KB.</div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="about">
+        <div class="container hero-content">
+            <h1>Hi, I'm <span class="highlight">Kavya Bhardwaj</span></h1>
+            <p>Data Science & Machine Learning Enthusiast <br> Transforming Data into Intelligence with AI, Computer
+                Vision, and Deep Learning.</p>
+            <div class="btn-group">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn"
+                    style="background: transparent; border: 1px solid var(--primary); margin-left: 10px;">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://linkedin.com/in/username" target="_blank" class="social-icon"><ion-icon
+                        name="logo-linkedin"></ion-icon></a>
+                <a href="https://github.com/username" target="_blank" class="social-icon"><ion-icon
+                        name="logo-github"></ion-icon></a>
+                <a href="mailto:kbvirgonaut2004@gmail.com" class="social-icon"><ion-icon
+                        name="mail-outline"></ion-icon></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><ion-icon name="hardware-chip-outline"></ion-icon> Core Skills</h3>
+                    <div class="tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Generative AI</span>
+                        <span class="tag">Prompt Engineering</span>
+                        <span class="tag">Data Science</span>
+                        <span class="tag">Problem Solving</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><ion-icon name="code-slash-outline"></ion-icon> Languages</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">C</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><ion-icon name="construct-outline"></ion-icon> Frameworks & Libraries</h3>
+                    <div class="tags">
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">NumPy</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">Matplotlib</span>
+                        <span class="tag">Seaborn</span>
+                        <span class="tag">Scikit-learn</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><ion-icon name="settings-outline"></ion-icon> Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">Jupyter</span>
+                        <span class="tag">Ollama</span>
+                        <span class="tag">OpenAI API</span>
+                        <span class="tag">Render</span>
+                        <span class="tag">Agile Scrum</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Oct 2025 - Jan 2026 (Virtual)</div>
+                        <h3 class="timeline-role">AIML Intern</h3>
+                        <h4 class="timeline-company">Infosys Springboard</h4>
+                        <ul>
+                            <li>Developed AI-driven archaeological site mapping system using ML and Computer Vision to
+                                analyze satellite imagery and identify potential sites.</li>
+                            <li>Built end-to-end ML pipelines with advanced image preprocessing and automated prediction
+                                workflows for enhanced visualization.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">April 2025 - July 2025 (Virtual)</div>
+                        <h3 class="timeline-role">Data Science Trainee</h3>
+                        <h4 class="timeline-company">Infosys Springboard (Pragati Cohort 5)</h4>
+                        <ul>
+                            <li>Completed 12-week intensive virtual training in Data Science and ML, covering Python,
+                                Statistical Inference, and Agile.</li>
+                            <li>Gained hands-on experience in data analysis, model building, and collaborative
+                                problem-solving.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">HeritageLens AI</div>
+                    </div>
+                    <p class="project-desc">AI platform for heritage site detection & erosion risk prediction using
+                        YOLOv11 and Random Forest. Real-time analysis with dashboards and automated reports.</p>
+                    <div class="tags">
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">YOLOv11</span>
+                        <span class="tag">Random Forest</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://kavyabhardwajdetectionappsbdec2025-8q7dvnbccs4mzgpcnv8qus.streamlit.app/"><ion-icon
+                                name="link-outline"></ion-icon> View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">AI Lead Intelligence Agent</div>
+                    </div>
+                    <p class="project-desc">Streamlit-based AI system to identify stakeholders in toxicology/drug
+                        discovery. Integrated PubMed data with Random Forest for lead prioritization.</p>
+                    <div class="tags">
+                        <span class="tag">Streamlit</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">Random Forest</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://3d-invitro-lead-intelligence-atjxapp5fof7xy4bnzrdjcv.streamlit.app/"><ion-icon
+                                name="link-outline"></ion-icon> View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">Bitcoin Market Sentiment</div>
+                    </div>
+                    <p class="project-desc">Random Forest models on trading metadata to predict trade direction. Applied
+                        SHAP for explainability and KMeans for trader segmentation.</p>
+                    <div class="tags">
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">SHAP</span>
+                        <span class="tag">KMeans</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/kavyabhardwaj2004/ds_Kavya_Bhardwaj"><ion-icon
+                                name="link-outline"></ion-icon> View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">E-Commerce Price Prediction</div>
+                        <span class="project-date">Multi-Modal</span>
+                    </div>
+                    <p class="project-desc">Designed a multi-modal pipeline combining text features (TF-IDF) and image
+                        embeddings (ResNet18) for price prediction on 75K+ products.</p>
+                    <div class="tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">ResNet18</span>
+                        <span class="tag">Computer Vision</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/kavyabhardwaj2004/ML_projects/blob/main/download_script.py"><ion-icon
+                                name="link-outline"></ion-icon> View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">DQMS | Digital Queue Management</div>
+                        <span class="project-date">Full-Stack</span>
+                    </div>
+                    <p class="project-desc">Real-time queuing system using Flask & SocketIO. Integrates rule-based AI &
+                        NLP to prioritize emergency cases and update queues instantly without refresh.</p>
+                    <div class="tags">
+                        <span class="tag">Flask</span>
+                        <span class="tag">SocketIO</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">SQLite</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/kavyabhardwaj2004/ML_projects/blob/main/download_script.py"><ion-icon
+                                name="link-outline"></ion-icon> View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">Employee Attrition Prediction</div>
+                        <span class="project-date">ML & EDA</span>
+                    </div>
+                    <p class="project-desc">Analyzed HR datasets to identify attrition drivers like satisfaction and
+                        salary. Trained ML models to predict employee behavior using extensive EDA.</p>
+                    <div class="tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">EDA</span>
+                        <span class="tag">Scikit-learn</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/kavyabhardwaj2004/ML_projects/blob/main/HR_dept_analysis.py"><ion-icon
+                                name="link-outline"></ion-icon> View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-title">Crop Recommendation System</div>
+                        <span class="project-date">Classification</span>
+                    </div>
+                    <p class="project-desc">ML models to recommend crops based on soil nutrients (N, P, K, pH). Achieved
+                        best performance with Random Forest using Stratified K-Fold validation.</p>
+                    <div class="tags">
+                        <span class="tag">Random Forest</span>
+                        <span class="tag">Classification</span>
+                        <span class="tag">Data-Driven</span>
+                    </div>
+                    <div class="project-links">
+                        <a
+                            href="https://github.com/kavyabhardwaj2004/ML_projects/blob/main/Agriculture_crop_analysis.py"><ion-icon
+                                name="link-outline"></ion-icon> View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">Education & Certifications</h2>
+            <div class="education-grid">
+                <div class="card-generic">
+                    <h3 class="card-title">B.Tech in ECE</h3>
+                    <div class="card-subtitle">ABES Engineering College (AKTU)</div>
+                    <div class="card-meta">Oct 2023 - Sept 2027</div>
+                </div>
+                <div class="card-generic">
+                    <h3 class="card-title">Class 10th-12th</h3>
+                    <div class="card-subtitle">Gurukul The School (CBSE)</div>
+                </div>
+                <!-- Achievements -->
+                <div class="card-generic" style="border-color: var(--secondary);">
+                    <h3 class="card-title">HackFest-24 Achievement</h3>
+                    <div class="card-subtitle">GDG Cloud</div>
+                    <p class="card-meta">Participation Certificate</p>
+                </div>
+            </div>
+
+            <div class="certs-grid" style="margin-top: 30px;">
+                <div class="card-generic">
+                    <h3 class="card-title" style="font-size: 1rem; color: var(--secondary);">Certificates</h3>
+                    <ul
+                        style="padding-left: 20px; list-style-type: disc; color: var(--text-secondary); margin-top: 10px;">
+                        <li>Data Science Foundation Certification</li>
+                        <li>Artificial Intelligence Primer Certification</li>
+                        <li>Explore Machine Learning using Python</li>
+                        <li>Principles of Generative AI</li>
+                        <li>Master SQL for Data Science</li>
+                        <li>Python Certification from Udemy</li>
+                    </ul>
+                </div>
+                <div class="card-generic">
+                    <h3 class="card-title" style="font-size: 1rem; color: var(--secondary);">Extracurricular</h3>
+                    <ul
+                        style="padding-left: 20px; list-style-type: disc; color: var(--text-secondary); margin-top: 10px;">
+                        <li><strong>College Fest-Saarang:</strong> Event Management & Anchor (Dec 2024)</li>
+                        <li><strong>Amazon ML Challenge-Unstop:</strong> Lead Member (Oct 2023 - Oct 2024)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <p class="footer-text">Hapur, Uttar Pradesh | +91 9084049141</p>
+            <div class="social-links">
+                <a href="mailto:kbvirgonaut2004@gmail.com" class="social-icon"><ion-icon name="mail"></ion-icon></a>
+                <a href="https://linkedin.com/in/kavyabhardwaj" target="_blank" class="social-icon"><ion-icon
+                        name="logo-linkedin"></ion-icon></a>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.8rem; color: rgba(255,255,255,0.3);">© 2026 Kavya Bhardwaj. All
+                rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
